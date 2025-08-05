@@ -1,0 +1,1 @@
+Example interview task for Abacus Medicine
