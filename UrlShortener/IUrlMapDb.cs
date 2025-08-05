@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace UrlShortener
+namespace UrlShortenerProject
 {
     public interface IUrlMapDb
     {
