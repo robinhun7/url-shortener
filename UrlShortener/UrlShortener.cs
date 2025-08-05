@@ -27,7 +27,7 @@ public class UrlShortener
     public string Expand(string shortUrl)
     {
         if (string.IsNullOrWhiteSpace(shortUrl))
-            throw new ArgumentException("ShortURL cannot be empty.", nameof(shortUrl));
+            throw new ArgumentException("Short URL cannot be empty.", nameof(shortUrl));
 
         var original = _db.GetLongUrl(shortUrl);
 
