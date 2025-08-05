@@ -13,8 +13,10 @@ public class UrlShortener
 
     public string Shorten(string longUrl)
     {
-        if (string.IsNullOrWhiteSpace(longUrl))
-            throw new ArgumentException("Long URL cannot be empty.", nameof(longUrl));
+        if (string.IsNullOrWhiteSpace(longUrl) || !Uri.IsWellFormedUriString(longUrl, UriKind.Absolute))
+        {
+            throw new ArgumentException("Invalid URL provided.");
+        }
 
         var code = Guid.NewGuid().ToString("N")[..6];
         var shortUrl = $"https://sho.rt/{code}";

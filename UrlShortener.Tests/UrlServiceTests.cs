@@ -38,7 +38,7 @@ public class UrlServiceTests
         var service = new UrlShortener(new InMemoryUrlRepository());
 
         var ex = Assert.Throws<ArgumentException>(() => service.Shorten(invalidUrl));
-        Assert.Contains("Long URL cannot be empty", ex.Message);
+        Assert.Contains("Invalid URL provided.", ex.Message);
     }
 
     [Fact]
