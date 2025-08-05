@@ -1,0 +1,54 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+
+# ASP.NET temp files
+*.Publish.xml
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# Logs
+*.log
+
+# Test Results
+TestResults/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.sln.ide
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Others
+_ReSharper*/
+*.resharper
+*.DotSettings.user
+
+# User secrets
+secrets.json
+appsettings.*.json
+/UrlShortener.Tests/obj/project.assets.json
+/UrlShortener.Tests/obj/project.nuget.cache
+/UrlShortener.Tests/obj/UrlShortener.Tests.csproj.nuget.dgspec.json
+/UrlShortener.Tests/obj/UrlShortener.Tests.csproj.nuget.g.props
